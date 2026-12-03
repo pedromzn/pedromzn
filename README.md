@@ -11,7 +11,6 @@
   <a href="https://www.linkedin.com/in/pedro-menzinger/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://portfolio-alpha-brown-tcoe6u55ci.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-22C55E?style=for-the-badge&logo=vercel&logoColor=black" /></a>
   <a href="mailto:pedromenzinger@gmail.com"><img src="https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail&logoColor=22C55E" /></a>
-  <img src="https://img.shields.io/badge/Open%20to%20work-Europe%20%7C%20Remote-22C55E?style=for-the-badge&labelColor=0f172a" />
 </p>
 
 ---
