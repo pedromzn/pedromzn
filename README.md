@@ -75,7 +75,6 @@ My approach is centered on **clean architecture, strong API contracts, maintaina
   <img src="https://img.shields.io/badge/OpenAI-0f172a?style=for-the-badge&logo=openai&logoColor=white" />
   <img src="https://img.shields.io/badge/Claude-0f172a?style=for-the-badge&logo=anthropic&logoColor=white" />
   <img src="https://img.shields.io/badge/Gemini-0f172a?style=for-the-badge&logo=googlegemini&logoColor=white" />
-  <img src="https://img.shields.io/badge/Groq-0f172a?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/RAG-0f172a?style=for-the-badge&logoColor=white" />
 </p>
 
@@ -128,7 +127,7 @@ const engineer = {
   role: "Full Stack Engineer",
   frontend: ["React", "Vite", "TypeScript", "Tailwind CSS"],
   backend: ["Node.js", "TypeScript", "Express", "REST APIs"],
-  ai: ["OpenAI", "Claude", "Gemini", "Groq", "RAG"],
+  ai: ["OpenAI", "Claude", "Gemini", "RAG"],
   cloud: ["AWS", "Google Cloud", "Docker", "CI/CD", "Infrastructure as Code"],
   architecture: ["Modular Systems", "Horizontal & Vertical Scaling", "High Availability"],
   mindset: ["Code Quality", "Maintainability", "Production Readiness"],
